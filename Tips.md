@@ -1,5 +1,3 @@
-# Tips
-
 ## 3D printing maintenance
 
 **Ultimaker²**  
