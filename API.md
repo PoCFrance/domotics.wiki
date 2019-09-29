@@ -1,8 +1,8 @@
 We use NFC to communicate with a simple API. A mariadb server
-runs on the DOMOTICS VM to store users. There are the database 
+runs on the DOMOTICS VM to store users. There are in the database 
 named \"flask\_api\" that contains two tables: 
-- user: contains the different registered users as well as the UID of their card  
-- history: which contains the history of all the cards scanned  
+- user: contains the differents registered users as well as the UID of their card  
+- history: contains the history of all the cards scanned  
 
 The available routes to interact with the DB are:
 
