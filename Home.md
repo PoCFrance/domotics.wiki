@@ -1,8 +1,8 @@
-# Documentation du projet DOMOTICS
+# Documentation of DOMOTICS
 
-### DOMOTICS regroupe différents sous projets:
+### DOMOTICS groups different sub-projects:
 
--   Les lecteurs NFC (porte et multiprise)
--   L'API qui interragit avec les lecteurs
--   Le Monitoring des imprimantes
+- NFC readers (door and power-strip)
+- The API that interacts with readers
+- Monitoring of printers
 
