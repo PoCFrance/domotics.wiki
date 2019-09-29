@@ -1,5 +1,3 @@
-# API
-
 We use NFC to communicate with a simple API. A mariadb server
 runs on the DOMOTICS VM to store users. There are the database 
 named \"flask\_api\" that contains two tables: 
